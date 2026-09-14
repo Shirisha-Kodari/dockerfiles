@@ -3,4 +3,4 @@ RUN dnf install nginx -y
 RUN rm -rf /usr/shar/nginx/html/index.html 
 COPY index.html /usr/share/nginx/html/index.html
 CMD ["nginx", "-g", "daemon off;"] 
-#RUN rm -rf /usr/shar/nginx/html/index.html -->remove default content 
+#RUN rm -rf /usr/shar/nginx/html/index.html -->remove default content  

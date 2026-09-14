@@ -1,5 +1,5 @@
 FROM almalinux
-RUN mkdir /tmp/workdir-demo
+RUN mkdir /tmp/workdir-demo   
 #RUN cd /tmp/workdir-demo
 WORKDIR /tmp/workdir-demo
 RUN pwd
