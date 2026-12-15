@@ -1,6 +1,20 @@
 
 FROM almalinux:9
 
+ARG trainer="chaithanya"
+ARG course="devops"
+ARG duration="1200hrs"
+
+ENV trainer=${trainer} \
+    course=${course} \
+    duration=${duration}
+
+CMD ["sleep", "1000"]
+
+
+# ARG VARIABLES
+FROM almalinux:9
+
 ARG trainer="chaithanya" \ 
     course="devops" \
     duration="1200hrs"
