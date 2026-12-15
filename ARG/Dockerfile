@@ -7,6 +7,8 @@ ENV trainer=$trainer
 RUN echo "Hi, Course is: ${course}, duration is: ${duration}, trainer is: ${trainer}, version: ${version}"
 CMD ["sleep", "1000"]
 
+
+
 #ARG VERSION=1.0
 #FROM nginx:${VERSION}
 #-->docker build -t myapp --build-arg VERSION=latest .
