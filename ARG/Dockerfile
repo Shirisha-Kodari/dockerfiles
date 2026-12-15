@@ -8,7 +8,6 @@ ENV course="devops" \
 
 RUN echo "Hi, course is: ${course}, duration is: ${duration}, trainer is: ${trainer}"
 
-ENV trainer=${trainer}
 
 CMD ["sleep", "1000"]
 
