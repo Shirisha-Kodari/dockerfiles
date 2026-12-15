@@ -1,9 +1,17 @@
+
 FROM almalinux:9
+
 ARG trainer="chaithanya"
+
+ENV course="devops" \
     duration="130hrs"
-RUN echo "hi, course is: ${course}, duration is: ${duration}, tariner is: ${trainer}"
+
+RUN echo "Hi, course is: ${course}, duration is: ${duration}, trainer is: ${trainer}"
+
+ENV trainer=${trainer}
 
 CMD ["sleep", "1000"]
+
 
 
 
