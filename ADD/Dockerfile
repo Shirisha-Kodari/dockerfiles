@@ -1,5 +1,5 @@
 
-FROM almanlinux:3.1
+FROM almalinux:3.1
 RUN  dnf install nginx -y 
 CMD ["nginx", "-g", "daemon off;"]
 
