@@ -12,6 +12,9 @@ CMD ["nginx", "-g", "daemon off;"]
 
 
 
+
+
 #- docker build – Build an image.
 #- -t mynginx – Give image name mynginx.
 #- . – Use current directory as build context.
+

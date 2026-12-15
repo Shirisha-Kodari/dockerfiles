@@ -1,11 +1,29 @@
-ARG version
-FROM almalinux:${version:-9}
-ENV course="devops" \
-    duration="120hrs"
-ARG trainer="sivakumar"
-ENV trainer=$trainer
-RUN echo "Hi, Course is: ${course}, duration is: ${duration}, trainer is: ${trainer}, version: ${version}"
+FROM almalinux:9
+ARG trainer="chaithanya"
+    duration="130hrs"
+RUN echo "hi, course is: ${course}, duration is: ${duration}, tariner is: ${trainer}"
+
 CMD ["sleep", "1000"]
+
+
+
+
+
+
+
+
+
+
+
+# ARG version
+# FROM almalinux:${version:-9}
+# ENV course="devops" \
+#     duration="120hrs"
+# ARG trainer="sivakumar"
+# ENV trainer=$trainer
+# RUN echo "Hi, Course is: ${course}, duration is: ${duration}, trainer is: ${trainer}, version: ${version}"
+# CMD ["sleep", "1000"]
+
 
 
 
