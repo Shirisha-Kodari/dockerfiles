@@ -1,10 +1,9 @@
 
 FROM almalinux:9
 
-ARG trainer="chaithanya"
-
-ENV course="devops" \
-    duration="130hrs"
+ARG trainer="chaithanya" \ 
+    course="devops" \
+    duration="1200hrs"
 
 RUN echo "Hi, course is: ${course}, duration is: ${duration}, trainer is: ${trainer}"
 
