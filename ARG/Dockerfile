@@ -13,16 +13,16 @@ CMD ["sleep", "1000"]
 
 
 # ARG VARIABLES
-FROM almalinux:9
+# FROM almalinux:9
 
-ARG trainer="chaithanya" \ 
-    course="devops" \
-    duration="1200hrs"
+# ARG trainer="chaithanya" \ 
+#     course="devops" \
+#     duration="1200hrs"
 
-RUN echo "Hi, course is: ${course}, duration is: ${duration}, trainer is: ${trainer}"
+# RUN echo "Hi, course is: ${course}, duration is: ${duration}, trainer is: ${trainer}"
 
 
-CMD ["sleep", "1000"]
+# CMD ["sleep", "1000"]
 
 
 
